@@ -29,7 +29,7 @@ export const websites: Website[] = [
   { slug: "nbc-ghana-trust", name: "NBC Ghana Trust", url: "https://nbcghanatrust.com/", summary: "Employee benefits trust company", image: "/projects/nbc-ghana-trust.webp" },
   { slug: "akosombo-textiles", name: "Akosombo Textiles", url: "https://www.akosombotextiles.com/", summary: "Textile manufacturer and fashion collections", image: "/projects/akosombo-textiles.webp" },
   { slug: "kwaaba-foundation", name: "Kwaaba Foundation", url: "https://kwaabafoundation.org/about-kwaaba/", summary: "Non-profit for health and community initiatives", image: "/projects/kwaaba-foundation.webp" },
-  { slug: "greenhouse-international", name: "Greenhouse International Development", url: "https://greenhouseintdev.com/en/", summary: "Corporate site for the industrial park developer", image: "/projects/greenhouse-international.webp" },
+  { slug: "greenhouse-international", name: "Greenhouse International Development", url: "https://greenhouseintdev.com/en/", summary: "Corporate site for the industrial park developer", image: "/projects/greenhouse-international.webp", offline: true },
   { slug: "proptisgh", name: "Prop-Tis GH", url: "https://www.proptisgh.com/", summary: "Real estate listing platform", image: "/projects/proptisgh.webp" },
   { slug: "autism-destigma", name: "Autism Destigma", url: "https://autismdestigma.org/", summary: "Autism awareness non-profit", image: "/projects/autism-destigma.webp" },
   { slug: "plantsville-ghana", name: "Plantsville Ghana", url: "https://plantsvillegh.com/", summary: "Residences and lounge", image: "/projects/plantsville-ghana.webp" },
